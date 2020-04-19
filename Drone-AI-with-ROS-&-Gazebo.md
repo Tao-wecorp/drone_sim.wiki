@@ -8,6 +8,8 @@ Publish topics; Convert by PySDF; Spawn control
     training will happen actually on /cmd_vel (both on algorithms and controls)
 SJTU drone
 
+Control is such a delicate thing. where u put them, how much time you give time to run, a lot of weird behaviours. 
+
 
 OpenAI:
 
